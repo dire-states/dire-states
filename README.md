@@ -40,3 +40,13 @@ and shows how each node's mempool differs.
 - **Site:** [mainnet](https://dire-states.github.io/filecoin-public-mpool/)
 - **Source:** [filecoin-public-mpool](https://github.com/dire-states/filecoin-public-mpool)
 - **Data:** none stored. The page polls the nodes from your browser and shows only what happened since you opened it.
+
+### filharmony and filosophy
+
+What does it take to run a Filecoin storage miner? filharmony is a miner split into small
+independent daemons: Window PoSt, block production, sealing, and an MCP server and a web UI to drive
+them. filosophy is its proving half: one small Rust binary per sealing or PoSt step, built on the
+Filecoin proofs library. Together they seal sectors, prove them and produce blocks.
+
+- **Status:** experimental. Built for a private test network, not audited, not for mainnet.
+- **Source:** [filharmony](https://github.com/dire-states/filharmony) (start here: layout, build, known issues) · [filosophy](https://github.com/dire-states/filosophy)
