@@ -41,6 +41,17 @@ and shows how each node's mempool differs.
 - **Source:** [filecoin-public-mpool](https://github.com/dire-states/filecoin-public-mpool)
 - **Data:** none stored. The page polls the nodes from your browser and shows only what happened since you opened it.
 
+### filthy
+
+What is on chain right now? filthy is a chain explorer in one page, loaded on demand from Glif's
+public nodes. It lists the latest tipsets, opens their messages with params, return values and events
+decoded, and shows any actor's state. Built-in actor state is decoded in the browser down to its
+collections, such as a miner's sectors and deadlines, market deals or datacap balances.
+
+- **Site:** [mainnet](https://dire-states.github.io/filthy/#ep=glif-main) · [calibnet](https://dire-states.github.io/filthy/#ep=glif-calib)
+- **Source:** [filthy](https://github.com/dire-states/filthy)
+- **Data:** none stored. Every view is read from the node when you open it.
+
 ### filharmony and filosophy
 
 What does it take to run a Filecoin storage miner? filharmony is a miner split into small
